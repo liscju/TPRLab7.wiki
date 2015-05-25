@@ -1,0 +1,2 @@
+git remote set-url origin https://login@github.com/liscju/TPRLab7.git
+
